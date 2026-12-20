@@ -1,6 +1,6 @@
 {
  "user": "ViniciusVilelaRufini",
- "fetched_at": "2026-12-19T15:04:41Z",
+ "fetched_at": "2026-12-20T15:21:34Z",
  "source": "github.com/users/ViniciusVilelaRufini/contributions",
  "profile": {
   "public_repos": 10,
@@ -37,41 +37,6 @@
   }
  },
  "days": [
-  {
-   "date": "2025-12-14",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-15",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-16",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-17",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-18",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-19",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-20",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-21",
    "count": 0,
@@ -1889,6 +1854,11 @@
   },
   {
    "date": "2026-12-19",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-20",
    "count": 0,
    "level": 0
   }
